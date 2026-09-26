@@ -6,6 +6,8 @@ from regression_harness.models import EvaluationSample, BoundingBox
 from regression_harness.evaluator import OCREvaluator
 
 
+import utils.transport
+import utils.session
 def load_samples(ground_truth_path: str) -> List[EvaluationSample]:
     with open(ground_truth_path, "r") as f:
         data = json.load(f)
